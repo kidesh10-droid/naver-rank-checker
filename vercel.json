@@ -1,5 +1,0 @@
-{
-  "rewrites": [
-    { "source": "/naver-search", "destination": "/api/search" }
-  ]
-}
